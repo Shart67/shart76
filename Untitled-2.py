@@ -12,7 +12,7 @@ with tab1:
     col1, col2 = st.columns([1, 2])
 
     with col1:
-        st.image("https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80", width=200)
+        st.image("https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg?uselang=ru", width=200)
 
     with col2:
         st.subheader("Привіт, я майбутній Python Developer!")
